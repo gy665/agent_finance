@@ -1,0 +1,21 @@
+corpus_version: "1.0.0"
+raw_dirs:
+  - "data/raw/real"
+  - "data/raw/synthetic"
+structured_rate_grid: "data/structured/grille_taux.json"
+
+chunking:
+  chunk_size: 600
+  chunk_overlap: 100
+  separators: ["\n## ", "\n### ", "\n\n", "\n", " "]
+
+models:
+  bi_encoder: "BAAI/bge-m3"
+  cross_encoder: "BAAI/bge-reranker-v2-m3"
+  device: "cuda" 
+
+retrieval:
+  top_k_candidates: 10   # Étage 1 : FAISS (rappel)
+  top_n_rerank: 4        # Étage 2 : Cross-Encoder (précision)
+
+index_output_dir: "artifacts/indexes/v1_standard"

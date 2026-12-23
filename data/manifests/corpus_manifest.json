@@ -1,0 +1,85 @@
+{
+  "corpus_version": "1.0.0",
+  "generated_at_utc": "2026-12-23T17:25:14.966109+00:00",
+  "documents": [
+    {
+      "path": "data/raw/real/reglementation_bct_taux_2026.md",
+      "sha256": "cfb849a09695c864e7f806b31b0e4d29672c7b4ebe78d8dc5484d9c51f3fa916",
+      "char_count": 1177,
+      "metadata": {
+        "doc_id": "REG-BCT-2026-01",
+        "title": "Cadre réglementaire tunisien des taux d'intérêt et taux excessifs (2026)",
+        "origin": "real_public",
+        "source_ref": "BCT (TMM novembre 2026) & Arrêté de la ministre des finances du 28 juillet 2026 (JORT)",
+        "category": "reglementation",
+        "effective_date": "2026-08-01",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "data/raw/real/regles_endettement_pieces_garanties.md",
+      "sha256": "1ee9337de1f7339580bf792f4fd6d0a7fa43834072c643f826e58ea66ded673d",
+      "char_count": 1584,
+      "metadata": {
+        "doc_id": "POL-OCTROI-GEN-01",
+        "title": "Règles du taux d'endettement, pièces justificatives et garanties bancaires",
+        "origin": "real_public",
+        "source_ref": "Pratiques bancaires de place (Tunisie) & circulaires crédit aux particuliers",
+        "category": "pieces_garanties",
+        "effective_date": "2026-01-01",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "data/raw/synthetic/fiche_produit_mouaten_plus.md",
+      "sha256": "8338fde4b861c4549c533b4199c92afb90b8a38bb5fa93b3e08fd7a4db778587",
+      "char_count": 1042,
+      "metadata": {
+        "doc_id": "SYN-PROD-MOUATEN-PLUS",
+        "title": "Fiche Produit — Prêt Mouaten Plus",
+        "origin": "synthetic",
+        "source_ref": "Catalogue produits synthétique BNF v1.0",
+        "category": "fiche_produit",
+        "effective_date": "2026-01-01",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "data/raw/synthetic/fiche_produit_mouaten_standard.md",
+      "sha256": "f7907f98ff1d7c360afc0e41354ac72c4208515e48f6b4c0bab68159027226f4",
+      "char_count": 578,
+      "metadata": {
+        "doc_id": "SYN-PROD-MOUATEN-STD",
+        "title": "Fiche Produit — Prêt Mouaten Standard",
+        "origin": "synthetic",
+        "source_ref": "Catalogue produits synthétique BNF v1.0",
+        "category": "fiche_produit",
+        "effective_date": "2026-01-01",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "data/raw/synthetic/politique_octroi_limites.md",
+      "sha256": "9b1d1fd204ddcd7d5fb4f9d565fd3ebf247e0de918cd70b18b85858d01dc7583",
+      "char_count": 1402,
+      "metadata": {
+        "doc_id": "SYN-POL-LIMITES-01",
+        "title": "Politique interne d'octroi et plafonds réglementaires des crédits",
+        "origin": "synthetic",
+        "source_ref": "Politique interne synthétique BNF v1.0",
+        "category": "politique_octroi",
+        "effective_date": "2026-01-01",
+        "version": "1.0.0"
+      }
+    }
+  ],
+  "structured_sources": [
+    {
+      "path": "data/structured/grille_taux.json",
+      "sha256": "53e78a773c981dd13cfa4dfc0c6b0954175b177339f7349f2a8753546d848a94",
+      "version": "1.0.0",
+      "origin": "synthetic"
+    }
+  ],
+  "corpus_fingerprint": "55ab12f184a1e6c2"
+}

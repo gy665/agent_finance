@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "origin": "synthetic",
+    "effective_date": "2026-01-01",
+    "tmm_reference": 6.99,
+    "devise": "DT",
+    "note": "Taux nominaux annuels inférieurs aux seuils de taux excessifs BCT 2026"
+  },
+  "limites_globales": {
+    "habitat": {
+      "montant_min": 10000,
+      "montant_max": 500000,
+      "duree_min_annees": 5,
+      "duree_max_annees": 25
+    },
+    "consommation": {
+      "montant_min": 2000,
+      "montant_max": 100000,
+      "duree_min_annees": 1,
+      "duree_max_annees": 7
+    }
+  },
+  "grilles": {
+    "habitat": [
+      {
+        "duree_min": 5,
+        "duree_max": 10,
+        "tranches": [
+          {"montant_min": 10000, "montant_max": 95000, "taux_annuel": 7.95},
+          {"montant_min": 95001, "montant_max": 250000, "taux_annuel": 8.35},
+          {"montant_min": 250001, "montant_max": 500000, "taux_annuel": 8.85}
+        ]
+      },
+      {
+        "duree_min": 11,
+        "duree_max": 15,
+        "tranches": [
+          {"montant_min": 10000, "montant_max": 95000, "taux_annuel": 8.25},
+          {"montant_min": 95001, "montant_max": 250000, "taux_annuel": 8.75},
+          {"montant_min": 250001, "montant_max": 500000, "taux_annuel": 9.25}
+        ]
+      },
+      {
+        "duree_min": 16,
+        "duree_max": 25,
+        "tranches": [
+          {"montant_min": 10000, "montant_max": 95000, "taux_annuel": 8.65},
+          {"montant_min": 95001, "montant_max": 250000, "taux_annuel": 9.15},
+          {"montant_min": 250001, "montant_max": 500000, "taux_annuel": 9.65}
+        ]
+      }
+    ],
+    "consommation": [
+      {
+        "duree_min": 1,
+        "duree_max": 3,
+        "tranches": [
+          {"montant_min": 2000, "montant_max": 30000, "taux_annuel": 9.90},
+          {"montant_min": 30001, "montant_max": 100000, "taux_annuel": 10.40}
+        ]
+      },
+      {
+        "duree_min": 4,
+        "duree_max": 7,
+        "tranches": [
+          {"montant_min": 2000, "montant_max": 30000, "taux_annuel": 10.50},
+          {"montant_min": 30001, "montant_max": 100000, "taux_annuel": 10.95}
+        ]
+      }
+    ]
+  }
+}

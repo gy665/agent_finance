@@ -1,0 +1,19 @@
+# Environnement virtuel
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Index vectoriels lourds et caches modèles
+artifacts/indexes/
+.cache/
+
+# Logs d'expériences temporaires (on peut garder les rapports finaux si besoin)
+experiments/runs/
+
+# Fichiers système / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.env
