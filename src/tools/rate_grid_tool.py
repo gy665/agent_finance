@@ -57,6 +57,10 @@ def consulter_grille_taux(
                 "type_credit": type_credit,
                 "raisons": raisons,
                 "limites_autorisees": limites,
+                "instruction_stricte": (
+                    "Refuse la demande en citant uniquement les limites_autorisees ci-dessus. "
+                    "N'invente et ne mentionne AUCUN taux d'intérêt."
+                ),
                 "source": "grille_taux.json (v" + data["metadata"]["version"] + ")",
             },
             ensure_ascii=False,
@@ -98,6 +102,11 @@ def consulter_grille_taux(
                     "montant_dt": montant_dt,
                     "tranche_appliquee": f"{t['montant_min']} - {t['montant_max']} DT",
                     "taux_annuel_pct": t["taux_annuel"],
+                    "note_simulation": (
+                        f"Si tu vérifies un capital issu d'une simulation précédente et que ce taux "
+                        f"({t['taux_annuel']} %) diffère du taux utilisé avant, tu DOIS rappeler "
+                        f"simuler_credit avec taux_annuel={t['taux_annuel']} pour obtenir le vrai capital final."
+                    ),
                     "source": "grille_taux.json (v" + data["metadata"]["version"] + ")",
                 },
                 ensure_ascii=False,

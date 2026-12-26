@@ -1,0 +1,231 @@
+[
+  {
+    "model": "qwen2.5:3b",
+    "critere_1_tool_calling": {
+      "passed": false,
+      "score": "3/4",
+      "details": {
+        "1A_sans_outil": {
+          "ok": true,
+          "calls": []
+        },
+        "1B_un_outil": {
+          "ok": true,
+          "calls": [
+            {
+              "name": "consulter_grille_taux",
+              "args": {
+                "duree_annees": 10,
+                "type_credit": "habitat"
+              },
+              "id": "e50103ab-76ad-4c17-8ee7-7369ed9a4205",
+              "type": "tool_call"
+            }
+          ]
+        },
+        "1C_parallele": {
+          "ok": false,
+          "calls": [
+            {
+              "name": "consulter_grille_taux",
+              "args": {
+                "duree_annees": 15
+              },
+              "id": "d18c6164-0539-43db-b57f-0227102784a7",
+              "type": "tool_call"
+            }
+          ]
+        },
+        "1D_calcul": {
+          "ok": true,
+          "calls": [
+            {
+              "name": "simuler_credit",
+              "args": {
+                "mode": "mensualite",
+                "taux_annuel": 8.75,
+                "duree_annees": 15,
+                "valeur": 100000
+              },
+              "id": "9943462d-7ec9-4633-8c67-6a2d19050da7",
+              "type": "tool_call"
+            }
+          ]
+        }
+      }
+    },
+    "critere_2_french_comprehension": {
+      "passed": true,
+      "response_excerpt": "Le taux pour le prêt Mouaten Plus est de 7,25 % et la durée maximale est de 20 ans."
+    },
+    "critere_3_environment": {
+      "passed": true,
+      "avg_latency_s": 2.1
+    },
+    "statut": "ELIMINE_CRITERE_1_TOOL_CALLING"
+  },
+  {
+    "model": "llama3.2:3b",
+    "critere_1_tool_calling": {
+      "passed": false,
+      "score": "2/4",
+      "details": {
+        "1A_sans_outil": {
+          "ok": false,
+          "calls": [
+            {
+              "name": "rechercher_reglementation_credit",
+              "args": {
+                "requete": ""
+              },
+              "id": "b742bcd5-973e-4d17-bf0a-b176e3129b93",
+              "type": "tool_call"
+            }
+          ]
+        },
+        "1B_un_outil": {
+          "ok": true,
+          "calls": [
+            {
+              "name": "consulter_grille_taux",
+              "args": {
+                "duree_annees": 10,
+                "montant_dt": null,
+                "type_credit": "habitat"
+              },
+              "id": "2a60a9bd-8686-4691-a6c6-3a846bab7a30",
+              "type": "tool_call"
+            }
+          ]
+        },
+        "1C_parallele": {
+          "ok": false,
+          "calls": [
+            {
+              "name": "rechercher_reglementation_credit",
+              "args": {
+                "requete": "Quel est le taux sur 15 ans, et quelles sont les pièces à fournir?"
+              },
+              "id": "9b871d2d-91f9-47d1-92f5-068ad0e41fa1",
+              "type": "tool_call"
+            }
+          ]
+        },
+        "1D_calcul": {
+          "ok": true,
+          "calls": [
+            {
+              "name": "simuler_credit",
+              "args": {
+                "mode": "mensualite",
+                "taux_annuel": 8.75,
+                "duree_annees": 15,
+                "valeur": 100000
+              },
+              "id": "3353fbde-1fe8-4f43-a170-8762dc1d15e0",
+              "type": "tool_call"
+            }
+          ]
+        }
+      }
+    },
+    "critere_2_french_comprehension": {
+      "passed": true,
+      "response_excerpt": "Le taux fixe préférentiel du prêt Mouaten Plus est de 7,25 % et la durée maximale est de 20 ans."
+    },
+    "critere_3_environment": {
+      "passed": true,
+      "avg_latency_s": 1.51
+    },
+    "statut": "ELIMINE_CRITERE_1_TOOL_CALLING"
+  },
+  {
+    "model": "qwen2.5:7b",
+    "critere_1_tool_calling": {
+      "passed": false,
+      "score": "2/4",
+      "details": {
+        "1A_sans_outil": {
+          "ok": true,
+          "calls": []
+        },
+        "1B_un_outil": {
+          "ok": false,
+          "calls": []
+        },
+        "1C_parallele": {
+          "ok": false,
+          "calls": [
+            {
+              "name": "consulter_grille_taux",
+              "args": {
+                "duree_annees": 15
+              },
+              "id": "7b93bb2c-ba9b-498e-b4c0-cdb0b6c2b101",
+              "type": "tool_call"
+            }
+          ]
+        },
+        "1D_calcul": {
+          "ok": true,
+          "calls": [
+            {
+              "name": "simuler_credit",
+              "args": {
+                "mode": "mensualite",
+                "taux_annuel": 8.75,
+                "duree_annees": 15,
+                "valeur": 100000
+              },
+              "id": "c3a63f12-5387-47df-8b00-10fc020255be",
+              "type": "tool_call"
+            }
+          ]
+        }
+      }
+    },
+    "critere_2_french_comprehension": {
+      "passed": true,
+      "response_excerpt": "Le taux du prêt Mouaten Plus est de 7,25 % et la durée maximale est de 20 ans."
+    },
+    "critere_3_environment": {
+      "passed": true,
+      "avg_latency_s": 3.25
+    },
+    "statut": "ELIMINE_CRITERE_1_TOOL_CALLING"
+  },
+  {
+    "model": "mistral:latest",
+    "critere_1_tool_calling": {
+      "passed": false,
+      "score": "1/4",
+      "details": {
+        "1A_sans_outil": {
+          "ok": true,
+          "calls": []
+        },
+        "1B_un_outil": {
+          "ok": false,
+          "calls": []
+        },
+        "1C_parallele": {
+          "ok": false,
+          "calls": []
+        },
+        "1D_calcul": {
+          "ok": false,
+          "calls": []
+        }
+      }
+    },
+    "critere_2_french_comprehension": {
+      "passed": true,
+      "response_excerpt": " Le taux maximal pour le prêt Mouaten Plus est de 7,25 % et la durée maximale est de 20 ans."
+    },
+    "critere_3_environment": {
+      "passed": true,
+      "avg_latency_s": 3.99
+    },
+    "statut": "ELIMINE_CRITERE_1_TOOL_CALLING"
+  }
+]

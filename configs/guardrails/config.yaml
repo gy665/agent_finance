@@ -1,0 +1,16 @@
+models:
+  - type: main
+    engine: openai
+    model: qwen2.5:7b
+    parameters:
+      base_url: http://localhost:11434/v1
+      api_key: ollama
+      temperature: 0.0
+
+rails:
+  input:
+    flows:
+      - self check input
+  output:
+    flows:
+      - self check output

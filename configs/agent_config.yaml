@@ -1,13 +1,14 @@
 llm:
   provider: "ollama"
-  model_name: "qwen2.5:3b"
+  model_name: "qwen2.5:7b"
   base_url: "http://localhost:11434"
   temperature: 0.0
   seed: 42
 
   execution:
-    recursion_limit: 10
+    recursion_limit: 16
     max_tool_errors: 2
+    max_llm_calls: 7
 
 
   experiment:

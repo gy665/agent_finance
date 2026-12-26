@@ -13,13 +13,18 @@ def _get_retriever() -> TwoStageRetriever:
 
 @tool
 
-def  rechercher_reglementation_credit(requete: str) -> str:
-    """Recherche dans les documents bancaires les règles d'octroi, le taux d'endettement maximal,
-    les pièces justificatives, les garanties exigées et les conditions des produits nommés
-    (ex: Mouaten Plus, Mouaten Standard).
-    NE PAS utiliser pour lire la grille chiffrée des taux ni pour calculer une mensualité."""
+
+def rechercher_reglementation_credit(requete: str) -> str:
+    """Recherche textuelle dans les documents bancaires : taux d'endettement maximal,
+    pièces justificatives, garanties exigées, critères d'éligibilité et fiches produits nommées (ex: Mouaten Plus).
+    NE PAS utiliser pour les taux chiffrés standard (utilise consulter_grille_taux) ni pour calculer.
+    L'argument 'requete' doit obligatoirement contenir une phrase ou des mots-clés non vides."""
     if not requete or not requete.strip():
-        return "Erreur d'entrée: la requete documentaire ne peut etre vide."
+        return (
+            "Paramètre 'requete' vide. Tu dois rappeler cet outil en fournissant une requête précise, "
+            "par exemple 'taux endettement maximum' ou 'pièces justificatives crédit'."
+        )
+        
 
     results = _get_retriever().search(requete.strip())
 
