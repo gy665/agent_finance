@@ -18,9 +18,16 @@ def simuler_credit(
             {"statut": "entree_invalide", "message": "La durée doit être comprise entre 1 et 50 ans."},
             ensure_ascii=False,
         )
-    if taux_annuel < 0 or taux_annuel > 50:
+    if taux_annuel <= 0 or taux_annuel > 50:
         return json.dumps(
-            {"statut": "entree_invalide", "message": "Le taux annuel doit être compris entre 0 % et 50 %."},
+            {
+                "statut": "entree_invalide",
+                "message": (
+                    "Le taux annuel doit être strictement supérieur à 0 % (ex: 8.25). "
+                    "Tu dois d'abord appeler consulter_grille_taux(duree_annees=...) pour obtenir "
+                    "les taux en vigueur avant de lancer une simulation."
+                ),
+            },
             ensure_ascii=False,
         )
     if valeur <= 0:
@@ -69,6 +76,12 @@ def simuler_credit(
                 "taux_annuel_pct": taux_annuel,
                 "duree_annees": duree_annees,
                 "capital_max_empruntable_dt": round(capital_max, 2),
+                "verification_requise": (
+                    f"Appelle maintenant consulter_grille_taux(duree_annees={duree_annees}, "
+                    f"montant_dt={round(capital_max, 2)}) pour vérifier si ce montant appartient bien "
+                    f"à la tranche à {taux_annuel} %. Si le taux de cette tranche est différent, "
+                    "rappelle simuler_credit avec ce nouveau taux."
+                ),
             },
             ensure_ascii=False,
         )

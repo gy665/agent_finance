@@ -1,0 +1,5 @@
+# fichier ecrit en colang : langage de definition des conversation utlise par nvidia nemo guarfrails
+
+
+define bot refuse to respond
+  "Je suis désolé, cette demande ne relève pas de mon périmètre. Je suis un assistant bancaire dédié uniquement au conseil en crédit aux particuliers (règles d'octroi, grille des taux, simulation et fiches produits crédit)."
